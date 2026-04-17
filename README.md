@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi there, Im Abinaya
 
-<!--
-**abinayar2106/abinayar2106** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a sophomore at IIT Roorkee, learning 
+data science and actively building projects.
 
-Here are some ideas to get you started:
+## What I'm working on
+- 📊 Exploring datasets and building EDA projects
+- 🤖 Learning machine learning with scikit-learn
+  
+## Skills
+**Languages:** Python, SQL  
+**Libraries:** Pandas, NumPy, Matplotlib, Seaborn, scikit-learn  
+**Tools:** Jupyter, Git, GitHub  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently learning
+- Machine learning fundamentals
+- SQL window functions
+- Statistics for data science
+
+## Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](www.linkedin.com/in/abinaya-r-769571279/)
