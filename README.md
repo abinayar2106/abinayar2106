@@ -1,6 +1,6 @@
 # Hi there, Im Abinaya
 
-I'm a sophomore at IIT Roorkee, learning 
+I'm a junior at IIT Roorkee, learning 
 data science and actively building projects.
 
 ## What I'm working on
