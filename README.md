@@ -7,18 +7,18 @@ Third-year B.Tech. student at IIT Roorkee, working at the intersection of AI/ML 
 ## My works
 
 **Materials & Scientific ML**
-- 🔬 [Ni-Ti-Hf SMA Property Predictor]— physics-informed ML pipeline on the NASA SMA database; XGBoost/Random Forest surrogates + eigenvalue engine for transformation stretch matrix computation. SHAP interpretability to identify dominant microstructural drivers.
-- 🤖 [Research Intelligence Agent] — end-to-end RAG pipeline over research literature (PyMuPDF + MiniLM + ChromaDB + Groq). Deployed on HuggingFace Spaces.
+- [Ni-Ti-Hf SMA Property Predictor]— physics-informed ML pipeline on the NASA SMA database; XGBoost/Random Forest surrogates + eigenvalue engine for transformation stretch matrix computation. SHAP interpretability to identify dominant microstructural drivers.
+- [Research Intelligence Agent] — end-to-end RAG pipeline over research literature (PyMuPDF + MiniLM + ChromaDB + Groq). Deployed on HuggingFace Spaces.
 
 **Computer Vision & Sequence Modelling**
-- 🔡 [Distorted Visual Sequence Recognition]— CRNN (CNN + BiLSTM + CTC) for recognising character sequences under heavy occlusion and noise. ~34% relative CER improvement over baseline with attention mechanism.
+- [Distorted Visual Sequence Recognition]— CRNN (CNN + BiLSTM + CTC) for recognising character sequences under heavy occlusion and noise. ~34% relative CER improvement over baseline with attention mechanism.
 
 **Systems & Dev**
-- 🧠 [Memory Management Simulator] — user-space OS memory simulator with First/Best/Worst Fit allocation strategies, block coalescing, and two-level cache hierarchy (FIFO replacement).
-- 🗺️ [Repository Structure Analyser]— codebase visualisation tool using FastAPI + React Flow. Parses local Git repos, maps inter-file dependencies as a draggable node graph, and generates AI-powered file summaries on click (Groq API + local cache).
+- [Memory Management Simulator] — user-space OS memory simulator with First/Best/Worst Fit allocation strategies, block coalescing, and two-level cache hierarchy (FIFO replacement).
+- [Repository Structure Analyser]— codebase visualisation tool using FastAPI + React Flow. Parses local Git repos, maps inter-file dependencies as a draggable node graph, and generates AI-powered file summaries on click (Groq API + local cache).
 
 **Agentic Systems**
-- ⚡ [Agentic EV Tariff Optimiser] — three-agent ML framework (Demand Prediction, Tariff Pricing, Monitoring) on 30,000+ ACN charging sessions for dynamic per-kWh pricing optimisation.
+- [Agentic EV Tariff Optimiser] — three-agent ML framework (Demand Prediction, Tariff Pricing, Monitoring) on 30,000+ ACN charging sessions for dynamic per-kWh pricing optimisation.
 
 ---
 
