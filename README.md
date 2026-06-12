@@ -36,7 +36,7 @@ Third-year B.Tech. student at IIT Roorkee, working at the intersection of AI/ML 
 
 - Extending the SMA predictor with λ₂ compatibility analysis for NiTiHf systems
 - Deploying more projects as live demos
-- Overall polishing of my skills :)
+- Polishing my skills :)
 - Trying to do Open Source Contributions
 ---
 
